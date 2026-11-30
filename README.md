@@ -1,0 +1,2 @@
+# QR-LINK-STUDIO-APK
+QR LINK STUDIO Android Application
